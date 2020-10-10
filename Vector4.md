@@ -334,6 +334,37 @@ static func distanceSquared(_ value1: Vector4, _ value2: Vector4, result: inout 
   - value2: The second vector.
   - result: The squared distance between two vectors as an `inout` parameter.
 
+### `dot(_:_:)`
+
+Returns the dot product of two vectors.
+
+``` swift
+static func dot(_ value1: Vector4, _ value2: Vector4) -> Float
+```
+
+#### Parameters
+
+  - value1: The first vector.
+  - value2: The second vector.
+
+#### Returns
+
+The dot product of the two vectors.
+
+### `dot(_:_:result:)`
+
+Returns the dot product of two vectors.
+
+``` swift
+static func dot(_ value1: Vector4, _ value2: Vector4, result: inout Float)
+```
+
+#### Parameters
+
+  - value1: The first vector.
+  - value2: The second vector.
+  - result: The dot product of the two vectors as an `inout` parameter.
+
 ### `-(vector:)`
 
 Inverts the values in the `Vector4`.
