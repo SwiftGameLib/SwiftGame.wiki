@@ -105,6 +105,14 @@ var ceiling: Vector2
 
 The rounded vector
 
+### `floor`
+
+Returns a new vector that contains the members of the original vector rounded towards negative infinity.
+
+``` swift
+var floor: Vector2
+```
+
 ## Methods
 
 ### `barycentric(_:_:_:amount1:amount2:)`
