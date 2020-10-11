@@ -3,12 +3,12 @@
 Describes a 4D vector
 
 ``` swift
-public struct Vector4: Equatable, Codable, CustomDebugStringConvertible
+public struct Vector4: Equatable, Codable, CustomDebugStringConvertible, Hashable
 ```
 
 ## Inheritance
 
-`Codable`, `CustomDebugStringConvertible`, `Equatable`
+`Codable`, `CustomDebugStringConvertible`, `Equatable`, `Hashable`
 
 ## Initializers
 

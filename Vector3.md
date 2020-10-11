@@ -3,12 +3,12 @@
 Describes a 3D vector
 
 ``` swift
-public struct Vector3: Equatable, Codable, CustomDebugStringConvertible
+public struct Vector3: Equatable, Codable, CustomDebugStringConvertible, Hashable
 ```
 
 ## Inheritance
 
-`Codable`, `CustomDebugStringConvertible`, `Equatable`
+`Codable`, `CustomDebugStringConvertible`, `Equatable`, `Hashable`
 
 ## Initializers
 
