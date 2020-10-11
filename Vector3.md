@@ -437,6 +437,43 @@ static func dot(_ value1: Vector3, _ value2: Vector3, result: inout Float)
   - value2: The second vector.
   - result: The dot product of the two vectors as an `inout` parameter.
 
+### `hermite(_:tangent1:_:tangent2:amount:)`
+
+Creates a new `Vector3` that contains a hermite spline interpolation.
+
+``` swift
+static func hermite(_ value1: Vector3, tangent1: Vector3, _ value2: Vector3, tangent2: Vector3, amount: Float) -> Vector3
+```
+
+#### Parameters
+
+  - value1: The first position vector.
+  - tangent1: The first tangent vector.
+  - value2: The second position vector.
+  - tangent2: The second tangent vector.
+  - amount: Weighting factor.
+
+#### Returns
+
+The hermite spline interpolated vector.
+
+### `hermite(_:tangent1:_:tangent2:amount:result:)`
+
+Creates a new `Vector3` that contains a hermite spline interpolation.
+
+``` swift
+static func hermite(_ value1: Vector3, tangent1: Vector3, _ value2: Vector3, tangent2: Vector3, amount: Float, result: inout Vector3)
+```
+
+#### Parameters
+
+  - value1: The first position vector.
+  - tangent1: The first tangent vector.
+  - value2: The second position vector.
+  - tangent2: The second tangent vector.
+  - amount: Weighting factor.
+  - result: The hermite spline interpolated vector as an `inout` value.
+
 ### `-(vector:)`
 
 Inverts the values in the `Vector3`.
