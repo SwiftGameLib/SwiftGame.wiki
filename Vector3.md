@@ -191,6 +191,14 @@ Returns a new vector that contains the members of the original vector rounded to
 var floor: Vector3
 ```
 
+### `length`
+
+The length of this vector.
+
+``` swift
+var length: Float
+```
+
 ## Methods
 
 ### `barycentric(_:_:_:amount1:amount2:)`
