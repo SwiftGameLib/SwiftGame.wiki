@@ -490,6 +490,74 @@ static func hermite(_ value1: Vector3, tangent1: Vector3, _ value2: Vector3, tan
   - amount: Weighting factor.
   - result: The hermite spline interpolated vector as an `inout` value.
 
+### `lerp(_:_:amount:)`
+
+Creates a vector that contains the linear interpolation of the specified vectors.
+
+``` swift
+static func lerp(_ value1: Vector3, _ value2: Vector3, amount: Float) -> Vector3
+```
+
+#### Parameters
+
+  - value1: The first vector.
+  - value2: The second vector.
+  - amount: Weighting value (between 0.0 and 1.0).
+
+#### Returns
+
+The result of the linear interpolation of the specified vectors.
+
+### `lerp(_:_:amount:result:)`
+
+Creates a vector that contains the linear interpolation of the specified vectors.
+
+``` swift
+static func lerp(_ value1: Vector3, _ value2: Vector3, amount: Float, result: inout Vector3)
+```
+
+#### Parameters
+
+  - value1: The first vector.
+  - value2: The second vector.
+  - amount: Weighting value (between 0.0 and 1.0).
+  - result: The result of the linear interpolation of the specified vectors as an `inout` parameter.
+
+### `lerpPrecise(_:_:amount:)`
+
+Creates a vector that contains the linear interpolation of the specified vectors.
+Uses `MathHelper.lerpPrecise` for the interpolation for less efficient but more accurate results.
+
+``` swift
+static func lerpPrecise(_ value1: Vector3, _ value2: Vector3, amount: Float) -> Vector3
+```
+
+#### Parameters
+
+  - value1: The first vector.
+  - value2: The second vector.
+  - amount: Weighting value (between 0.0 and 1.0).
+
+#### Returns
+
+The result of the linear interpolation of the specified vectors.
+
+### `lerpPrecise(_:_:amount:result:)`
+
+Creates a vector that contains the linear interpolation of the specified vectors.
+Uses `MathHelper.lerpPrecise` for the interpolation for less efficient but more accurate results.
+
+``` swift
+static func lerpPrecise(_ value1: Vector3, _ value2: Vector3, amount: Float, result: inout Vector3)
+```
+
+#### Parameters
+
+  - value1: The first vector.
+  - value2: The second vector.
+  - amount: Weighting value (between 0.0 and 1.0).
+  - result: The result of the linear interpolation of the specified vectors as an `inout` parameter.
+
 ### `-(vector:)`
 
 Inverts the values in the `Vector3`.
