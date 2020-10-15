@@ -433,6 +433,68 @@ static func lerpPrecise(_ value1: Vector2, _ value2: Vector2, amount: Float, res
   - amount: Weighting value (between 0.0 and 1.0).
   - result: The result of the linear interpolation of the specified vectors as an `inout` parameter.
 
+### `max(_:_:)`
+
+Returns a vector that contains the maximal component values from two vectors.
+
+``` swift
+static func max(_ value1: Vector2, _ value2: Vector2) -> Vector2
+```
+
+#### Parameters
+
+  - value1: The first vector.
+  - value2: The second vector.
+
+#### Returns
+
+A Vector containing the maximal components from each source vector.
+
+### `max(_:_:result:)`
+
+Returns a vector that contains the maximal component values from two vectors.
+
+``` swift
+static func max(_ value1: Vector2, _ value2: Vector2, result: inout Vector2)
+```
+
+#### Parameters
+
+  - value1: The first vector.
+  - value2: The second vector.
+  - result: A Vector containing the maximal components from each source vector as an `inout` parameter.
+
+### `min(_:_:)`
+
+Returns a vector that contains the minimal component values from two vectors.
+
+``` swift
+static func min(_ value1: Vector2, _ value2: Vector2) -> Vector2
+```
+
+#### Parameters
+
+  - value1: The first vector.
+  - value2: The second vector.
+
+#### Returns
+
+A Vector containing the minimal components from each source vector.
+
+### `min(_:_:result:)`
+
+Returns a vector that contains the minimal component values from two vectors.
+
+``` swift
+static func min(_ value1: Vector2, _ value2: Vector2, result: inout Vector2)
+```
+
+#### Parameters
+
+  - value1: The first vector.
+  - value2: The second vector.
+  - result: A Vector containing the minimal components from each source vector as an `inout` parameter.
+
 ### `-(vector:)`
 
 Inverts the values in the `Vector2`.
