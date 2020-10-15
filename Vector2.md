@@ -121,6 +121,14 @@ The length of this vector.
 var length: Float
 ```
 
+### `lengthSquared`
+
+The squared length of this vector.
+
+``` swift
+var lengthSquared: Float
+```
+
 ## Methods
 
 ### `barycentric(_:_:_:amount1:amount2:)`
