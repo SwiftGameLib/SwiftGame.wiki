@@ -511,6 +511,39 @@ static func min(_ value1: Vector2, _ value2: Vector2, result: inout Vector2)
   - value2: The second vector.
   - result: A Vector containing the minimal components from each source vector as an `inout` parameter.
 
+### `smoothStep(_:_:amount:)`
+
+Creates a vector that contains the cubic interpolation of the specified vectors.
+
+``` swift
+static func smoothStep(_ value1: Vector2, _ value2: Vector2, amount: Float) -> Vector2
+```
+
+#### Parameters
+
+  - value1: The first vector.
+  - value2: The second vector.
+  - amount: Weighting value (between 0.0 and 1.0).
+
+#### Returns
+
+The result of the cubic interpolation of the specified vectors.
+
+### `smoothStep(_:_:amount:result:)`
+
+Creates a vector that contains the cubic interpolation of the specified vectors.
+
+``` swift
+static func smoothStep(_ value1: Vector2, _ value2: Vector2, amount: Float, result: inout Vector2)
+```
+
+#### Parameters
+
+  - value1: The first vector.
+  - value2: The second vector.
+  - amount: Weighting value (between 0.0 and 1.0).
+  - result: The result of the cubic interpolation of the specified vectors as an `inout` parameter.
+
 ### `-(vector:)`
 
 Inverts the values in the `Vector2`.
