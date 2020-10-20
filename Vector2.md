@@ -129,6 +129,14 @@ The squared length of this vector.
 var lengthSquared: Float
 ```
 
+### `normalized`
+
+Returns a vector containing the normalized vector for a vector.
+
+``` swift
+var normalized: Vector2
+```
+
 ## Methods
 
 ### `barycentric(_:_:_:amount1:amount2:)`
