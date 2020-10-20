@@ -511,6 +511,22 @@ static func min(_ value1: Vector2, _ value2: Vector2, result: inout Vector2)
   - value2: The second vector.
   - result: A Vector containing the minimal components from each source vector as an `inout` parameter.
 
+### `reflect(by:)`
+
+Creates a new vector that contains the reflected vector of this vector and the provided normal.
+
+``` swift
+func reflect(by normal: Vector2) -> Vector2
+```
+
+#### Parameters
+
+  - normal: Reflection normal.
+
+#### Returns
+
+Reflected vector.
+
 ### `smoothStep(_:_:amount:)`
 
 Creates a vector that contains the cubic interpolation of the specified vectors.
