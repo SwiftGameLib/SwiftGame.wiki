@@ -137,6 +137,14 @@ Returns a vector containing the normalized vector for a vector.
 var normalized: Vector2
 ```
 
+### `rounded`
+
+Returns a vector containing the members of this vector rounded to the nearest integer.
+
+``` swift
+var rounded: Vector2
+```
+
 ## Methods
 
 ### `barycentric(_:_:_:amount1:amount2:)`
